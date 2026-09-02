@@ -1,9 +1,10 @@
-# Hi, I'm Nicholas Henry Sophomore at Northeastern University for Mechanical Engineering and Computer Science👋
+# Hi, I'm Nicholas Henry 👋
+## Sophomore at Northeastern University for Mechanical Engineering and Computer Science
 
 Software developer who likes building things - games, autonomous vehicles, ML tools, and full-stack web apps.
 Interested in aerospace and embedded systems and always looking to build something cool!
 
-**⚡ Lead Software Engineer, Simulation** @ Northeastern Electric Racing · **🚀 Software Engineer** @ SEDS (NEST)
+**Lead Software Engineer, Simulation** @ Northeastern Electric Racing | **Software Engineer** @ SEDS (NEST)
 
 ---
 
@@ -24,7 +25,7 @@ Interested in aerospace and embedded systems and always looking to build somethi
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 - 🐏 [SheepFinder](https://github.com/fastfruits/sheep-tracker) - Lost animal finding site based on my time studying abroad in Northern Ireland
 - 🌐 [Portfolio Website](https://github.com/fastfruits/fastfruits.github.io) — Personal site to showcase myself and my personal projects.
 - 🧠 [CV AI Text Transcriber](https://github.com/fastfruits/Text-Transcriber) — TensorFlow handwriting recognition with TTS output.
