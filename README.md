@@ -1,6 +1,7 @@
-# Hi, I'm Nicholas Henry 👋
+4# Hi, I'm Nicholas Henry Sophomore at Northeastern University for Mechanical Engineering and Computer Science👋
 
 Software developer who likes building things - games, autonomous vehicles, ML tools, and full-stack web apps.
+Interested in aerospace and embedded systems and always looking to build something cool!
 
 **⚡ Lead Software Engineer, Simulation** @ Northeastern Electric Racing · **🚀 Software Engineer** @ SEDS (NEST)
 
@@ -24,9 +25,10 @@ Software developer who likes building things - games, autonomous vehicles, ML to
 ---
 
 ### 🚀 Featured Projects
-- 🌐 [Portfolio Website](https://github.com/fastfruits/Website) — Personal site.
+- 🐏 [SheepFinder](https://github.com/fastfruits/sheep-tracker) - Lost animal finding site based on my time studying abroad in Northern Ireland
+- 🌐 [Portfolio Website](https://github.com/fastfruits/fastfruits.github.io) — Personal site to showcase myself and my personal projects.
 - 🧠 [CV AI Text Transcriber](https://github.com/fastfruits/Text-Transcriber) — TensorFlow handwriting recognition with TTS output.
-- 🏆 [Energy Education](https://github.com/fastfruits/Energy-Education) — Flask web app to educate children on the benfits and how to conserve energy.
+- 🏆 [Energy Education](https://github.com/fastfruits/Energy-Education) — Flask web app to educate children on the benefits and how to conserve energy.
 - 🧠 [Neural Network](https://github.com/fastfruits/neural-network) — Small two layer neural system designed to work on the MNIST dataset achieving 90% accuracy.
 - 🚗 [Ten80 Autonomous Vehicle](https://github.com/fastfruits/AutonomousVehicle_Ten802023-2024) — micro:bit self-driving car with IR & ultrasonic sensors.
 - 🏆 [Medieval RPG](https://github.com/fastfruits/MedievalRPG1) — 1st place GameJam. 2D top-down RPG built in Java.
