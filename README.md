@@ -1,4 +1,4 @@
-4# Hi, I'm Nicholas Henry Sophomore at Northeastern University for Mechanical Engineering and Computer Science👋
+# Hi, I'm Nicholas Henry Sophomore at Northeastern University for Mechanical Engineering and Computer Science👋
 
 Software developer who likes building things - games, autonomous vehicles, ML tools, and full-stack web apps.
 Interested in aerospace and embedded systems and always looking to build something cool!
