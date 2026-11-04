@@ -38,3 +38,4 @@ Interested in aerospace and embedded systems and always looking to build somethi
 
 [![Email](https://img.shields.io/badge/Email-nicholasahenry06%40gmail.com-blue?style=flat-square&logo=gmail)](mailto:nicholasahenry06@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nahenry06-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/nahenry06/)
+[![X (Twitter)](https://img.shields.io/badge/X-nhenrydev-0077B5?style=flat-square&logo=X)](https://x.com/nhenrydev)
