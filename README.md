@@ -1,6 +1,6 @@
 # Hi, I'm Nicholas Henry 👋
 ## Sophomore at Northeastern University for Mechanical Engineering and Computer Science
-## Incoming Software Engineer at Citizens Spring 2027
+## Incoming Software Engineer at Citizens Spring 2027 and LinkedIn Summer 2027!
 Software developer who likes building things - games, autonomous vehicles, ML tools, and full-stack web apps.
 Interested in aerospace and embedded systems and always looking to build something cool!
 
